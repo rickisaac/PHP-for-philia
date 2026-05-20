@@ -1,0 +1,20 @@
+RewriteEngine On
+
+# Redirect to non-php extension if clean URLs are desired
+# (Basic setup to redirect traffic to public index if not a file/dir,
+# but our current structure links directly to .php files for simplicity)
+
+# Prevent directory listing
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Protect config files
+<FilesMatch "^\.env|config\.php|database\.php">
+    Require all denied
+</FilesMatch>

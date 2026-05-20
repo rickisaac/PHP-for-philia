@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .btn-gold {
+        @apply px-6 py-3 bg-philia-gold text-philia-black font-semibold tracking-wider uppercase rounded hover:bg-yellow-500 transition duration-300;
+    }
+    .btn-outline {
+        @apply px-6 py-3 border border-philia-gold text-philia-gold font-semibold tracking-wider uppercase rounded hover:bg-philia-gold hover:text-philia-black transition duration-300;
+    }
+    .glass-panel {
+        @apply bg-black bg-opacity-40 backdrop-blur-md border border-gray-800 rounded-xl;
+    }
+}
+
+body {
+    background-color: #0C0C0C;
+    color: #F5F5F5;
+    font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif;
+}
+
+/* Hide scrollbar for gallery */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Philia Events</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0A0A0A] text-[#EAEAEA] font-['Inter'] antialiased">
+
+    <!-- Header -->
+    <header class="glass-header fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold font-['Syne'] tracking-wider text-white">
+                PHILIA<span class="text-[#8A2BE2]">EVENTS</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-8 items-center font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-wide">
+                <a href="index.html" class="hover:text-[#8A2BE2] transition-colors">Home</a>
+                <a href="about.html" class="hover:text-[#8A2BE2] transition-colors">About Us</a>
+                <a href="services.html" class="hover:text-[#8A2BE2] transition-colors">Services</a>
+                <a href="portfolio.html" class="text-[#8A2BE2]">Portfolio</a>
+                <a href="contact.html" class="btn-glow magnetic">Book Now</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-white focus:outline-none z-50">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-[#0A0A0A] z-[60] flex flex-col justify-center items-center">
+        <button id="close-menu-btn" class="absolute top-6 right-6 text-white text-3xl focus:outline-none hover:text-[#8A2BE2] transition-colors">
+            <i class="fas fa-times"></i>
+        </button>
+        <nav class="flex flex-col space-y-8 text-center text-3xl font-['Syne'] font-bold">
+            <a href="index.html" class="hover:text-[#8A2BE2] transition-colors">Home</a>
+            <a href="about.html" class="hover:text-[#8A2BE2] transition-colors">About Us</a>
+            <a href="services.html" class="hover:text-[#8A2BE2] transition-colors">Services</a>
+            <a href="portfolio.html" class="text-[#8A2BE2]">Portfolio</a>
+            <a href="contact.html" class="text-[#8A2BE2] mt-4">Book Now</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-40 pb-10 px-6 relative border-b border-white/10">
+        <div class="container mx-auto text-center fade-up">
+            <h1 class="text-5xl md:text-7xl font-['Syne'] font-extrabold mb-6">THE <span class="text-[#D4AF37]">ARCHIVE</span></h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg md:text-xl font-light">Proof that we don't just talk. We execute.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Masonry Style CSS Grid) -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+
+            <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 stagger-grid">
+
+                <!-- Gallery Item 1 -->
+                <a href="#" class="gallery-item block relative group overflow-hidden rounded-xl stagger-item break-inside-avoid">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Concert Crowd" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[#00E5FF] text-xs font-bold tracking-widest uppercase mb-1">Corporate</span>
+                        <h3 class="text-xl font-['Syne'] font-bold text-white">Somajiguda Annual Gala</h3>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 2 -->
+                <a href="#" class="gallery-item block relative group overflow-hidden rounded-xl stagger-item break-inside-avoid">
+                    <img src="https://images.unsplash.com/photo-1533174000255-a63442f6d280?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sparklers" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[#8A2BE2] text-xs font-bold tracking-widest uppercase mb-1">SFX & Pyro</span>
+                        <h3 class="text-xl font-['Syne'] font-bold text-white">Cold Fire Entry</h3>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 3 -->
+                <a href="#" class="gallery-item block relative group overflow-hidden rounded-xl stagger-item break-inside-avoid">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="DJ Deck" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[#D4AF37] text-xs font-bold tracking-widest uppercase mb-1">Entertainment</span>
+                        <h3 class="text-xl font-['Syne'] font-bold text-white">Jubilee Hills Private Set</h3>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 4 -->
+                <a href="#" class="gallery-item block relative group overflow-hidden rounded-xl stagger-item break-inside-avoid">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding Decor" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[#00E5FF] text-xs font-bold tracking-widest uppercase mb-1">Luxury Décor</span>
+                        <h3 class="text-xl font-['Syne'] font-bold text-white">Modern Floral Wedding</h3>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 5 -->
+                <a href="#" class="gallery-item block relative group overflow-hidden rounded-xl stagger-item break-inside-avoid">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Surprise Party" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[#8A2BE2] text-xs font-bold tracking-widest uppercase mb-1">Surprise Event</span>
+                        <h3 class="text-xl font-['Syne'] font-bold text-white">Rooftop Proposal</h3>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 6 -->
+                <a href="#" class="gallery-item block relative group overflow-hidden rounded-xl stagger-item break-inside-avoid">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Live Band" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[#D4AF37] text-xs font-bold tracking-widest uppercase mb-1">Live Music</span>
+                        <h3 class="text-xl font-['Syne'] font-bold text-white">Foundation Day Bash</h3>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] pt-20 pb-10 border-t border-white/10 mt-10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div class="md:col-span-2">
+                    <a href="index.html" class="text-3xl font-bold font-['Syne'] tracking-wider text-white block mb-6">
+                        PHILIA<span class="text-[#8A2BE2]">EVENTS</span>
+                    </a>
+                    <p class="text-gray-400 max-w-sm mb-8">Engineering next-level event experiences for the modern crowd. Bold, dynamic, and unforgettable.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8A2BE2] transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8A2BE2] transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8A2BE2] transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-['Syne'] mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Our Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors text-white">Portfolio</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-['Syne'] mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-[#8A2BE2]"></i>
+                            <span>Hyderabad, Telangana, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-[#8A2BE2]"></i>
+                            <a href="tel:+919032537733" class="hover:text-white transition-colors">+91 90325 37733</a>
+                        </li>
+                        <li class="mt-4">
+                            <a href="https://wa.me/919032537733" target="_blank" class="inline-flex items-center text-[#25D366] hover:text-white transition-colors font-medium">
+                                <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat on WhatsApp
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
+                <p>&copy; <span id="year"></span> Philia Events. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-gray-400">Privacy Policy</a>
+                    <a href="#" class="hover:text-gray-400">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Philia Events</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0A0A0A] text-[#EAEAEA] font-['Inter'] antialiased">
+
+    <!-- Header -->
+    <header class="glass-header fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold font-['Syne'] tracking-wider text-white">
+                PHILIA<span class="text-[#8A2BE2]">EVENTS</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-8 items-center font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-wide">
+                <a href="index.html" class="hover:text-[#8A2BE2] transition-colors">Home</a>
+                <a href="about.html" class="hover:text-[#8A2BE2] transition-colors">About Us</a>
+                <a href="services.html" class="text-[#8A2BE2]">Services</a>
+                <a href="portfolio.html" class="hover:text-[#8A2BE2] transition-colors">Portfolio</a>
+                <a href="contact.html" class="btn-glow magnetic">Book Now</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-white focus:outline-none z-50">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-[#0A0A0A] z-[60] flex flex-col justify-center items-center">
+        <button id="close-menu-btn" class="absolute top-6 right-6 text-white text-3xl focus:outline-none hover:text-[#8A2BE2] transition-colors">
+            <i class="fas fa-times"></i>
+        </button>
+        <nav class="flex flex-col space-y-8 text-center text-3xl font-['Syne'] font-bold">
+            <a href="index.html" class="hover:text-[#8A2BE2] transition-colors">Home</a>
+            <a href="about.html" class="hover:text-[#8A2BE2] transition-colors">About Us</a>
+            <a href="services.html" class="text-[#8A2BE2]">Services</a>
+            <a href="portfolio.html" class="hover:text-[#8A2BE2] transition-colors">Portfolio</a>
+            <a href="contact.html" class="text-[#8A2BE2] mt-4">Book Now</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-40 pb-10 px-6 relative border-b border-white/10">
+        <div class="container mx-auto text-center fade-up">
+            <h1 class="text-5xl md:text-7xl font-['Syne'] font-extrabold mb-6">OUR <span class="text-[#00E5FF]">ARSENAL</span></h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg md:text-xl font-light">The tools, tricks, and tech we use to blow minds.</p>
+        </div>
+    </section>
+
+    <!-- Main Layout with Sticky Nav -->
+    <section class="py-16 relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12">
+
+                <!-- Sidebar / Scrollspy -->
+                <aside class="w-full md:w-1/4 hidden md:block">
+                    <div class="sticky-sidebar bg-[#111111] p-8 rounded-2xl border border-white/5 shadow-2xl">
+                        <h4 class="text-lg font-bold font-['Syne'] mb-6 uppercase tracking-widest text-gray-500">Categories</h4>
+                        <ul class="space-y-4 font-['Plus_Jakarta_Sans'] font-medium">
+                            <li><a href="#sfx" class="service-nav-link text-gray-400 hover:text-white transition-colors block py-2 border-l-2 border-transparent hover:border-[#8A2BE2] pl-4">SFX & Pyro</a></li>
+                            <li><a href="#entertainment" class="service-nav-link text-gray-400 hover:text-white transition-colors block py-2 border-l-2 border-transparent hover:border-[#8A2BE2] pl-4">Entertainment</a></li>
+                            <li><a href="#surprise" class="service-nav-link text-gray-400 hover:text-white transition-colors block py-2 border-l-2 border-transparent hover:border-[#8A2BE2] pl-4">Surprise Events</a></li>
+                            <li><a href="#corporate" class="service-nav-link text-gray-400 hover:text-white transition-colors block py-2 border-l-2 border-transparent hover:border-[#8A2BE2] pl-4">Corporate</a></li>
+                            <li><a href="#decor" class="service-nav-link text-gray-400 hover:text-white transition-colors block py-2 border-l-2 border-transparent hover:border-[#8A2BE2] pl-4">Luxury Décor</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Content Area -->
+                <div class="w-full md:w-3/4 space-y-32">
+
+                    <!-- SFX -->
+                    <div id="sfx" class="service-section pt-10">
+                        <div class="flex items-center gap-4 mb-8 fade-up">
+                            <span class="text-4xl text-[#8A2BE2]"><i class="fas fa-fire"></i></span>
+                            <h2 class="text-4xl font-['Syne'] font-bold">SFX & Special Effects</h2>
+                        </div>
+                        <p class="text-gray-400 mb-10 text-lg fade-up">Turn your event into a concert. We bring the heat, the fog, and the spectacle.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 stagger-grid">
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-cloud text-2xl text-[#00E5FF] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Low Fog</h3>
+                                <p class="text-sm text-gray-500">Walk on clouds. Perfect for first dances and grand entries.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-fire-flame-simple text-2xl text-[#00E5FF] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Cold Pyro</h3>
+                                <p class="text-sm text-gray-500">Indoor-safe, spectacular fountain sparks for high-energy moments.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-snowflake text-2xl text-[#00E5FF] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Snow Effect</h3>
+                                <p class="text-sm text-gray-500">Create a winter wonderland vibe instantly.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-dumpster-fire text-2xl text-[#00E5FF] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Fire Machine</h3>
+                                <p class="text-sm text-gray-500">Vertical flame columns synchronized to the music.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-wind text-2xl text-[#00E5FF] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Smoke & CO2</h3>
+                                <p class="text-sm text-gray-500">Plunging CO2 jets to cool the crowd during beat drops.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Entertainment -->
+                    <div id="entertainment" class="service-section pt-10">
+                        <div class="flex items-center gap-4 mb-8 fade-up">
+                            <span class="text-4xl text-[#8A2BE2]"><i class="fas fa-music"></i></span>
+                            <h2 class="text-4xl font-['Syne'] font-bold">Party Entertainment</h2>
+                        </div>
+                        <p class="text-gray-400 mb-10 text-lg fade-up">Because a party is only as good as the crowd's energy.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 stagger-grid">
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-camera text-2xl text-[#D4AF37] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">360° Video Booth</h3>
+                                <p class="text-sm text-gray-500">With integrated smoke effects for that viral slow-mo reel.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-headphones text-2xl text-[#D4AF37] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">DJs & Dance Floors</h3>
+                                <p class="text-sm text-gray-500">Top-tier DJs and LED dance floors that react to the beat.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-guitar text-2xl text-[#D4AF37] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Live Performers</h3>
+                                <p class="text-sm text-gray-500">Bands, instrumentalists, and fire dancers.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-masks-theater text-2xl text-[#D4AF37] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Themed Costumes</h3>
+                                <p class="text-sm text-gray-500">Interactive greeters and character performers.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <i class="fas fa-gamepad text-2xl text-[#D4AF37] mb-4"></i>
+                                <h3 class="text-xl font-bold mb-2">Games & Activities</h3>
+                                <p class="text-sm text-gray-500">Modern arcade setups and engaging group activities.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Surprise Events -->
+                    <div id="surprise" class="service-section pt-10">
+                        <div class="flex items-center gap-4 mb-8 fade-up">
+                            <span class="text-4xl text-[#8A2BE2]"><i class="fas fa-gift"></i></span>
+                            <h2 class="text-4xl font-['Syne'] font-bold">Surprise Events</h2>
+                        </div>
+                        <p class="text-gray-400 mb-10 text-lg fade-up">We specialize in keeping secrets and orchestrating mind-blowing reveals.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 stagger-grid">
+                            <div class="hover-card stagger-item p-6 flex items-start gap-4">
+                                <div class="w-16 h-16 rounded-full bg-[#111] flex items-center justify-center shrink-0">
+                                    <i class="fas fa-heart text-[#ff3366] text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Love Proposals</h3>
+                                    <p class="text-sm text-gray-500">Cinematic setups, hidden photographers, and the perfect "Yes" moment.</p>
+                                </div>
+                            </div>
+                            <div class="hover-card stagger-item p-6 flex items-start gap-4">
+                                <div class="w-16 h-16 rounded-full bg-[#111] flex items-center justify-center shrink-0">
+                                    <i class="fas fa-cake-candles text-[#ff3366] text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Birthday Surprises</h3>
+                                    <p class="text-sm text-gray-500">From midnight flash mobs to customized luxury room setups.</p>
+                                </div>
+                            </div>
+                            <div class="hover-card stagger-item p-6 flex items-start gap-4">
+                                <div class="w-16 h-16 rounded-full bg-[#111] flex items-center justify-center shrink-0">
+                                    <i class="fas fa-film text-[#ff3366] text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Roof-Top Theatre</h3>
+                                    <p class="text-sm text-gray-500">Private outdoor movie screenings under the stars with premium seating.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Corporate -->
+                    <div id="corporate" class="service-section pt-10">
+                        <div class="flex items-center gap-4 mb-8 fade-up">
+                            <span class="text-4xl text-[#8A2BE2]"><i class="fas fa-briefcase"></i></span>
+                            <h2 class="text-4xl font-['Syne'] font-bold">Corporate Events</h2>
+                        </div>
+                        <p class="text-gray-400 mb-10 text-lg fade-up">Professional doesn't mean boring. We inject culture and excitement into corporate gatherings.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 stagger-grid">
+                            <div class="hover-card stagger-item p-6">
+                                <h3 class="text-xl font-bold mb-2">Product Launches</h3>
+                                <p class="text-sm text-gray-500">Make noise. We handle the staging, lighting, and reveal mechanics.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <h3 class="text-xl font-bold mb-2">Annual / Foundation Days</h3>
+                                <p class="text-sm text-gray-500">End-to-end management for massive employee celebrations.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <h3 class="text-xl font-bold mb-2">Award Functions</h3>
+                                <p class="text-sm text-gray-500">Red carpet setups, dynamic AV presentations, and elegant gala dinners.</p>
+                            </div>
+                            <div class="hover-card stagger-item p-6">
+                                <h3 class="text-xl font-bold mb-2">Team Building</h3>
+                                <p class="text-sm text-gray-500">High-energy offsites that people actually want to attend.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decor -->
+                    <div id="decor" class="service-section pt-10">
+                        <div class="flex items-center gap-4 mb-8 fade-up">
+                            <span class="text-4xl text-[#8A2BE2]"><i class="fas fa-wand-magic-sparkles"></i></span>
+                            <h2 class="text-4xl font-['Syne'] font-bold">Luxury Décor</h2>
+                        </div>
+                        <p class="text-gray-400 mb-10 text-lg fade-up">Setting the scene with bespoke installations and modern floral artistry.</p>
+
+                        <div class="flex flex-wrap gap-4 stagger-grid">
+                            <span class="stagger-item px-6 py-3 rounded-full border border-gray-700 bg-gray-900/50 text-sm font-medium">Weddings</span>
+                            <span class="stagger-item px-6 py-3 rounded-full border border-gray-700 bg-gray-900/50 text-sm font-medium">Haldi & Mehendi</span>
+                            <span class="stagger-item px-6 py-3 rounded-full border border-gray-700 bg-gray-900/50 text-sm font-medium">Anniversaries</span>
+                            <span class="stagger-item px-6 py-3 rounded-full border border-gray-700 bg-gray-900/50 text-sm font-medium">Inaugurals</span>
+                            <span class="stagger-item px-6 py-3 rounded-full border border-gray-700 bg-gray-900/50 text-sm font-medium">Themed Birthdays</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#050505] pt-20 pb-10 border-t border-white/10 mt-20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div class="md:col-span-2">
+                    <a href="index.html" class="text-3xl font-bold font-['Syne'] tracking-wider text-white block mb-6">
+                        PHILIA<span class="text-[#8A2BE2]">EVENTS</span>
+                    </a>
+                    <p class="text-gray-400 max-w-sm mb-8">Engineering next-level event experiences for the modern crowd. Bold, dynamic, and unforgettable.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8A2BE2] transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8A2BE2] transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8A2BE2] transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-['Syne'] mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors text-white">Our Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-['Syne'] mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-[#8A2BE2]"></i>
+                            <span>Hyderabad, Telangana, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-[#8A2BE2]"></i>
+                            <a href="tel:+919032537733" class="hover:text-white transition-colors">+91 90325 37733</a>
+                        </li>
+                        <li class="mt-4">
+                            <a href="https://wa.me/919032537733" target="_blank" class="inline-flex items-center text-[#25D366] hover:text-white transition-colors font-medium">
+                                <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat on WhatsApp
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
+                <p>&copy; <span id="year"></span> Philia Events. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-gray-400">Privacy Policy</a>
+                    <a href="#" class="hover:text-gray-400">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
